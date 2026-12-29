@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #f1f5f9;
+  --bg-panel: #ffffff;
+  --bg-elevated: #f8fafc;
+  --border-subtle: #cbd5e1;
+  --border-strong: #94a3b8;
+  --text-primary: #0f172a;
+  --text-muted: #475569;
+  --accent-primary: #0284c7;
+  --accent-hover: #0369a1;
+  --status-ok: #16a34a;
+  --status-warn: #d97706;
+  --status-err: #dc2626;
+}
+
+.dark {
+  --bg-primary: #0b0f17;
+  --bg-panel: #131a24;
+  --bg-elevated: #1b2432;
+  --border-subtle: #283548;
+  --border-strong: #3b4d66;
+  --text-primary: #e2e8f0;
+  --text-muted: #94a3b8;
+  --accent-primary: #0284c7;
+  --accent-hover: #0ea5e9;
+  --status-ok: #22c55e;
+  --status-warn: #f59e0b;
+  --status-err: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Barras de desplazamiento técnicas sutiles */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-primary);
+}
+
+/* Ajustes KaTeX para paneles compactos */
+.katex-display {
+  margin: 0.35em 0 !important;
+}
+.katex {
+  font-size: 1.02em !important;
+}
